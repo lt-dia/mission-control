@@ -1,6 +1,42 @@
 {
   "notes": [
     {
+      "id": "not_822uw2xe874gjg",
+      "object": "note",
+      "title": "Senior full-stack engineer opportunity at Transient with recruiter",
+      "owner": {
+        "name": "Ilolo Izu",
+        "email": "ilolo@lawtrades.com"
+      },
+      "created_at": "2026-11-30T19:33:14.569Z",
+      "updated_at": "2026-11-30T20:00:53.049Z",
+      "deleted_at": null
+    },
+    {
+      "id": "not_baoqsvem0qhcu2",
+      "object": "note",
+      "title": "Recruiting screen and background discussion with Bekah",
+      "owner": {
+        "name": "Ilolo Izu",
+        "email": "ilolo@lawtrades.com"
+      },
+      "created_at": "2026-11-30T18:00:29.851Z",
+      "updated_at": "2026-11-30T18:43:13.630Z",
+      "deleted_at": null
+    },
+    {
+      "id": "not_c2tvjrhjenb9e0",
+      "object": "note",
+      "title": "Employment termination with Brian and Ash",
+      "owner": {
+        "name": "Ilolo Izu",
+        "email": "ilolo@lawtrades.com"
+      },
+      "created_at": "2026-11-30T14:02:52.868Z",
+      "updated_at": "2026-11-30T14:11:42.574Z",
+      "deleted_at": null
+    },
+    {
       "id": "not_ifyw7d6s7d68fv",
       "object": "note",
       "title": "War Room",
@@ -23,44 +59,8 @@
       "created_at": "2026-11-25T14:58:50.241Z",
       "updated_at": "2026-11-25T16:50:46.661Z",
       "deleted_at": null
-    },
-    {
-      "id": "not_5be3bknecrtfwq",
-      "object": "note",
-      "title": "Finance fundamentals: leverage, capital structure, and market efficiency",
-      "owner": {
-        "name": "Ilolo Izu",
-        "email": "ilolo@lawtrades.com"
-      },
-      "created_at": "2026-11-25T02:36:30.124Z",
-      "updated_at": "2026-11-25T03:44:32.074Z",
-      "deleted_at": null
-    },
-    {
-      "id": "not_4d1u3li2q0udry",
-      "object": "note",
-      "title": "Eng Standup",
-      "owner": {
-        "name": "Ilolo Izu",
-        "email": "ilolo@lawtrades.com"
-      },
-      "created_at": "2026-11-24T15:59:36.605Z",
-      "updated_at": "2026-11-24T16:19:30.985Z",
-      "deleted_at": null
-    },
-    {
-      "id": "not_qa659pth7sbvc6",
-      "object": "note",
-      "title": "War Room",
-      "owner": {
-        "name": "Ilolo Izu",
-        "email": "ilolo@lawtrades.com"
-      },
-      "created_at": "2026-11-23T15:59:05.742Z",
-      "updated_at": "2026-11-23T16:21:27.951Z",
-      "deleted_at": null
     }
   ],
   "hasMore": true,
-  "cursor": "eyJjcmVhdGVkX2F0IjoiMjAyNi0xMS0yM1QxNTo1OTowNS43NDJaIiwibGFzdF9kb2NfaWQiOiJmYjU2M2ViNS0xNWM4LTQ5NWUtYTJlMy1mYTAxZjAxMzNiYzAifQ"
+  "cursor": "eyJjcmVhdGVkX2F0IjoiMjAyNi0xMS0yNVQxNDo1ODo1MC4yNDFaIiwibGFzdF9kb2NfaWQiOiJmN2QyZDZkZi02ZDBiLTQ5NTMtYjQ3Ny05ZWRlYjgwODFiNDIifQ"
 }
